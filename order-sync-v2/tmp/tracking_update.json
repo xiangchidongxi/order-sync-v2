@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "name": "郭旭",
+      "imei": "IBGLA2506TBE5V",
+      "daily": 7.87,
+      "orderNo": "SA2603140090091033",
+      "model": "影石 360Ace Pro2",
+      "spec": "街拍套装+内存卡+读卡器 标配",
+      "lease": "2026-03-17 ~ 2026-06-14",
+      "days": 90,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "朱喜峰",
+      "imei": "IBGLA2505SHJ4Y",
+      "daily": 7.87,
+      "orderNo": "SA2511280086863975",
+      "model": "影石 360Ace Pro2",
+      "spec": "街拍套装+内存卡+读卡器 标配",
+      "lease": "2026-03-03 ~ 2026-05-31",
+      "days": 90,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "高群",
+      "imei": "5WTZMAM0022LT8",
+      "daily": 9.13,
+      "orderNo": "SA2510280085644051",
+      "model": "大疆 Osmo Pocket 3",
+      "spec": "全能套装 黑色",
+      "lease": "2025-10-31 ~ 2026-10-30",
+      "days": 365,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "安泓儒",
+      "imei": "5WTZN2Q002Y8L5",
+      "daily": 9.13,
+      "orderNo": "SA2509250084329064",
+      "model": "大疆 Osmo Pocket 3",
+      "spec": "全能套装 黑色",
+      "lease": "2025-09-29 ~ 2026-09-28",
+      "days": 365,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "张金辉",
+      "imei": "5WTRN8B002P18B",
+      "daily": 8.33,
+      "orderNo": "SA2509250084328999",
+      "model": "大疆 Osmo Pocket 3",
+      "spec": "标配 黑色",
+      "lease": "2025-09-29 ~ 2026-09-28",
+      "days": 365,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "李棋霖",
+      "imei": "5WTCN5V0022TCC",
+      "daily": 8.11,
+      "orderNo": "SA2509240084279157",
+      "model": "大疆 Osmo Pocket 3",
+      "spec": "标配 黑色",
+      "lease": "2025-09-28 ~ 2026-09-27",
+      "days": 365,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "刘涛",
+      "imei": "6S6DL7C00A5LH8",
+      "daily": 4.86,
+      "orderNo": "SA2509120083831513",
+      "model": "Osmo Action 4",
+      "spec": "标配 黑色",
+      "lease": "2025-09-17 ~ 2026-09-16",
+      "days": 365,
+      "store": "拍易租数码租赁"
+    },
+    {
+      "name": "张宇杰",
+      "imei": "5WTZN7W002C573",
+      "daily": 18.43,
+      "orderNo": "SA2605090091557374",
+      "model": "Osmo Pocket 3",
+      "spec": "标准版+128G内存卡+读卡器",
+      "lease": "2026-05-13 ~ 2026-05-19",
+      "days": 7,
+      "store": "拍易租二店"
+    },
+    {
+      "name": "冯尉锦",
+      "imei": "ANGZNCF0023WKL",
+      "daily": 12.67,
+      "orderNo": "SA2604240091181976",
+      "model": "大疆 Pocket 4",
+      "spec": "标准套装",
+      "lease": "2026-04-27 ~ 2026-07-25",
+      "days": 90,
+      "store": "拍易租二店"
+    },
+    {
+      "name": "陶袁凯",
+      "imei": "IBGLA2506UYFM7",
+      "daily": 8.99,
+      "orderNo": "SA2604040090611988",
+      "model": "影石 360Ace Pro2",
+      "spec": "街拍套装【标配+拓展仓+手柄+手绳+冷靴装饰件+冷靴按键】 128GB内存卡+读卡器",
+      "lease": "2026-04-09 ~ 2026-07-07",
+      "days": 90,
+      "store": "拍易租二店"
+    },
+    {
+      "name": "陆婉",
+      "imei": "5WT4P19002A01S",
+      "daily": 8.31,
+      "orderNo": "SA2603300090496543",
+      "model": "Osmo Pocket 3",
+      "spec": "全能套装+128G内存卡+读卡器",
+      "lease": "2026-04-04 ~ 2026-07-02",
+      "days": 90,
+      "store": "拍易租二店"
+    },
+    {
+      "name": "袁军",
+      "imei": "IBGLA2508EAUUT",
+      "daily": 8.99,
+      "orderNo": "SA2603190090216906",
+      "model": "影石 360Ace Pro2",
+      "spec": "街拍套装【标配+拓展仓+手柄+手绳+冷靴装饰件+冷靴按键】 128GB内存卡+读卡器",
+      "lease": "2026-03-23 ~ 2026-06-20",
+      "days": 90,
+      "store": "拍易租二店"
+    }
+  ],
+  "date_col": "14日"
+}
